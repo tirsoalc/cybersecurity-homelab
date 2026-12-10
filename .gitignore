@@ -14,7 +14,8 @@
 credentials.txt
 passwords.txt
 
-# Dedicated secrets folders
+# Dedicated secrets folders & local assistant context
 secrets/
 private/
 .credentials/
+GEMINI.md
